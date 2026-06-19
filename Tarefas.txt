@@ -3,3 +3,4 @@ Edisander Neri Machado da Silva
 Estudar git
 Fazer exercicios
 Ler documentação Versionamento 
+Feito em 19 06 2026
