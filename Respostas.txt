@@ -1,0 +1,41 @@
+ac8b35b (HEAD -> master) feat: cria arquivo README inicialEvidência
+4c52472 feat: adiciona lista inicial de tarefas
+3968f34 feat: cria arquivo README inicialEvidência
+
+index de7211a..aac8b5b 100644
+--- a/Tarefas.txt
++++ b/Tarefas.txt
+@@ -1,4 +1,4 @@
+ comprar pão
+ Estudar git
+ Fazer exercicios
+-Ler documentação Versionamento
+\ No newline at end of file
++Ler documentação Versionamento j
+\ No newline at end of file
+
+Qual a diferença entre os dois comandos?
+O git log mostra a log por completo com o usuario que fez e a data
+o git log --online mostra oque mudou e comando
+
+commit 7d67a24bee5ed48d2d8018dd4957134b27ac5aa9 (HEAD -> master)
+Author: unknown <edisander.silva@aluno.senai.br>
+Date:   Wed Jun 17 16:07:01 2026 -0500
+
+     feat: Respostas.txt
+
+diff --git a/Respostas.txt b/Respostas.txt
+index bd59482..914a8ac 100644
+--- a/Respostas.txt
++++ b/Respostas.txt
+@@ -13,3 +13,7 @@ index de7211a..aac8b5b 100644
+ \ No newline at end of file
+ +Ler documentação Versionamento j
+ \ No newline at end of file
++
++Qual a diferença entre os dois comandos?
++O git log mostra a log por completo com o usuario que fez e a data
++o git log --online mostra oque mudou e comando
+\ No newline at end of file
+ele mostra oque acabei de modificar.
+
